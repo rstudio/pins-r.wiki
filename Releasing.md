@@ -1,0 +1,3 @@
+To release this package to CRAN, run the [tools/release-cran.R](https://github.com/rstudio/pins/blob/master/tools/release-cran.R) script before building the package, followed by building the package as `R CMD build --resave-data pins`.
+
+This is required since the vignettes in this package have a lot of images shared with the website, which make the package too large for CRAN, and would cause CRAN to request us to reduce the package size. Similar for the `--resave-data pins` flag which helps reduce of the CRAN inndex for the `packages` board.
